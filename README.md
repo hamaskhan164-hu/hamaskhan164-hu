@@ -2,7 +2,7 @@
 
 ### BS Computer Science Student | UET Peshawar | Aspiring Software Engineer
 
-Welcome to my GitHub! I'm a **BS Computer Science student at the University of Engineering & Technology (UET), Peshawar** (Section E), passionate about building real, working software — not just theory.
+Welcome to my GitHub! I'm a **BS Computer Science student at the University of Engineering & Technology (UET), Peshawar** (Section A), passionate about building real, working software — not just theory.
 
 I learn by building complete systems: from database design and backend logic to a clean, user-friendly frontend.
 
