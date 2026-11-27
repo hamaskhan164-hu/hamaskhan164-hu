@@ -82,6 +82,7 @@ An animated PHP/MySQL online banking system with a live dashboard, money movemen
 
 ## 🤝 Connect With Me
 
+- 💼 LinkedIn: **Hamas Khan** — https://www.linkedin.com/in/hamas-khan-75a9763ab/
 - 📧 Email: **hamaskhan164@gmail.com**
 - ▶️ YouTube (English stories): **Kahani Chirag** — https://www.youtube.com/@KahaniEmbers
 - ▶️ YouTube (Urdu stories): **Jungle Jhoom** — https://www.youtube.com/@JanwaronKiMastiPK
